@@ -1,0 +1,25 @@
+# Dataset (too large for GitHub — download from Kaggle)
+data/
+
+# Saved model files
+results/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.DS_Store
+
+# Keep result plots but not binary model files
+!results/
+!results/*.png
+!results/README.md
